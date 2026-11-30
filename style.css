@@ -1,0 +1,14 @@
+.student { 
+    cursor: pointer;
+    margin: 4px 0; 
+}
+.details {
+    margin-left: 20px;
+    color: #444;
+}
+nav a {
+    margin-right: 10px;
+    cursor: pointer;
+    color: blue;
+    text-decoration: underline;
+}
