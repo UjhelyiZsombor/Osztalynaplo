@@ -47,3 +47,24 @@ document.querySelectorAll('nav a').forEach(link => {
         loadStudents(link.dataset.class);
     });
 });
+
+const statOut = document.querySelector('#statOut');
+
+statOut.hidden = true;
+
+document.getElementById('stat').addEventListener('click', () => {
+    out.hidden = true;
+    classSelect.hidden = true;
+    statOut.hidden = false;
+});
+
+document.querySelectorAll('nav a[data-class]').forEach(link => {
+    link.addEventListener('click', () => {  
+        out.hidden = false;
+        classSelect.hidden = false;
+        statOut.hidden = true;
+
+        classSelect.value = link.dataset.class;
+        loadStudents(link.dataset.class);
+    });
+});
